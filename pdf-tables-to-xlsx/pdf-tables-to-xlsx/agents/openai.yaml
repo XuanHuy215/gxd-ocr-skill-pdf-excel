@@ -1,0 +1,4 @@
+name: pdf-tables-to-xlsx
+friendly_name: "PDF Tables to XLSX — Multi-Agent Vision Pipeline"
+description: "Convert complex, multi-page, scanned, rotated, or mixed PDF tables (price bulletins, catalogs, BOQs, financial schedules) into clean, formula-driven multi-sheet Excel (.xlsx) workbooks with parallel vision subagents, HSV red-stamp filtering, mathematical QA checksums, and Excel recalculation verification."
+default_prompt: "Use the pdf-tables-to-xlsx skill to inspect all pages, preprocess rotations/stamps, extract all tables in parallel using vision subagents, run mathematical QA checks, and build a verified multi-sheet .xlsx workbook from this PDF:"
